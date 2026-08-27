@@ -1,3 +1,8 @@
+## ✨✨✨Cheer 08/2026
+Our paper is PUBLICATED in **Sustainable Cities and Society** (IF=13.3)
+https://www.sciencedirect.com/science/article/abs/pii/S2210670726007304
+
+
 ## 🚀🚀 Update 07/29/2026
 The data and resources are updated as **highlighted🟨** below.
 <img width="1042" height="727" alt="屏幕截图 2026-07-29 204727" src="https://github.com/user-attachments/assets/8b431fc0-bb05-4458-a368-a91021d8a442" />
