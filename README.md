@@ -10,11 +10,11 @@ If you use this dataset or code in your research, please cite the following pape
 @article{WANG2026107846,
 title = {LLM-empowered agents for lifeline network recovery with graph-guided MCP tools},
 journal = {Sustainable Cities and Society},
+author = {Hongyu Wang and Shenghua Zhou and Zhengyi Chen and Wentao Wang and Lingli Li and S. Thomas Ng}}
 volume = {149},
 pages = {107846},
 year = {2026},
 doi = {https://doi.org/10.1016/j.scs.2026.107846},
-author = {Hongyu Wang, Shenghua Zhou, Zhengyi Chen, Wentao Wang, Lingli Li, and S. Thomas Ng}}
 ```
 
 ## 🚀🚀 Update 07/29/2026
