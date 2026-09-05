@@ -14,7 +14,7 @@ volume = {149},
 pages = {107846},
 year = {2026},
 doi = {https://doi.org/10.1016/j.scs.2026.107846},
-author = {Hongyu Wang, Shenghua Zhou, Zhengyi Chen, Wentao Wang, Lingli Li, and S. {Thomas Ng}}}
+author = {Hongyu Wang, Shenghua Zhou, Zhengyi Chen, Wentao Wang, Lingli Li, and S. Thomas Ng}}
 ```
 
 ## 🚀🚀 Update 07/29/2026
