@@ -6,7 +6,7 @@ https://www.sciencedirect.com/science/article/abs/pii/S2210670726007304
 
 If you use this dataset or code in your research, please cite the following paper:
 
-
+```bibtex
 @article{YourCitationKey,
   title = {Global assessment of healthcare accessibility under extreme floods: A geospatial analysis},
   journal = {Sustainable Cities and Society},
@@ -17,8 +17,8 @@ If you use this dataset or code in your research, please cite the following pape
   doi = {https://doi.org/10.1016/j.scs.2026.107846},
   url = {https://www.sciencedirect.com/science/article/pii/S221067072501138X},
   author = {Your Name and Colleague Name and Another Name}
-}}
-
+}
+```
 
 ## 🚀🚀 Update 07/29/2026
 The data and resources are updated as **highlighted🟨** below.
