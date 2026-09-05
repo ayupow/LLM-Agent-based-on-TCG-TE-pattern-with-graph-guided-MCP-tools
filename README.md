@@ -1,23 +1,20 @@
 
 
 ## Citation
-Our paper is PUBLICATED in **Sustainable Cities and Society** (IF=13.3)
+Our paper is publicated in **Sustainable Cities and Society** (IF=13.3)
 https://www.sciencedirect.com/science/article/abs/pii/S2210670726007304
 
 If you use this dataset or code in your research, please cite the following paper:
 
 ```bibtex
-@article{YourCitationKey,
-  title = {Global assessment of healthcare accessibility under extreme floods: A geospatial analysis},
-  journal = {Sustainable Cities and Society},
-  volume = {129},
-  pages = {107846},
-  year = {2026},
-  issn = {2210-6707},
-  doi = {https://doi.org/10.1016/j.scs.2026.107846},
-  url = {https://www.sciencedirect.com/science/article/pii/S221067072501138X},
-  author = {Your Name and Colleague Name and Another Name}
-}
+@article{WANG2026107846,
+title = {LLM-empowered agents for lifeline network recovery with graph-guided MCP tools},
+journal = {Sustainable Cities and Society},
+volume = {149},
+pages = {107846},
+year = {2026},
+doi = {https://doi.org/10.1016/j.scs.2026.107846},
+author = {Hongyu Wang, Shenghua Zhou, Zhengyi Chen, Wentao Wang, Lingli Li, and S. {Thomas Ng}}}
 ```
 
 ## 🚀🚀 Update 07/29/2026
